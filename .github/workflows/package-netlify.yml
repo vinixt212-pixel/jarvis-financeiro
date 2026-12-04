@@ -25,7 +25,7 @@ jobs:
 
       - name: Commit updated upload package
         run: |
-          if git diff --quiet -- jarvis-mobile-pwa.zip; then
+          if git ls-files --error-unmatch jarvis-mobile-pwa.zip >/dev/null 2>&1 && git diff --quiet -- jarvis-mobile-pwa.zip; then
             echo "Upload package is already current."
             exit 0
           fi
