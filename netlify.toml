@@ -1,0 +1,5 @@
+[build]
+  publish = "jarvis-mobile-site"
+
+[context.production]
+  publish = "jarvis-mobile-site"
