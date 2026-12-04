@@ -29,6 +29,8 @@ Este é o projeto local do aplicativo JARVIS que estamos desenvolvendo nesta con
 
 ## Publicação
 
-Edite os arquivos em `jarvis-mobile-site/`. Para gerar um novo pacote, compacte o conteúdo dessa pasta com os arquivos na raiz do ZIP, substitua `jarvis-mobile-pwa.zip` e envie o ZIP como uma nova versão do projeto Netlify. Ao alterar arquivos estáticos, aumente também a versão em `service-worker.js` para renovar o cache dos iPhones.
+Edite os arquivos em `jarvis-mobile-site/` e envie as alterações para a branch `main` deste repositório. O Netlify publica automaticamente `jarvis-mobile-site/` a cada push. O GitHub Actions também reconstrói `jarvis-mobile-pwa.zip` com os arquivos do site na raiz do pacote.
+
+Ao alterar arquivos estáticos, incremente a versão do cache em `service-worker.js` para que os iPhones instalados recebam a atualização.
 
 `jarvis-config.js` contém a URL do projeto e a chave publicável do Supabase. Não coloque nesse arquivo nem compartilhe a chave `service_role` ou uma senha do banco.
